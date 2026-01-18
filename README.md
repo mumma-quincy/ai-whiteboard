@@ -12,6 +12,10 @@ Infinite Canvas Feel: Responsive whiteboard that adjusts to your window size.
 
 Local Proxy Setup: Configured to bypass CORS issues during local development.
 
+Screenshots
+
+Tip: The AI Whiteboard in action.
+
 Prerequisites
 
 Node.js (v14 or higher)
